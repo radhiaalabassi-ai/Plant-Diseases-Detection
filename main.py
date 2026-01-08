@@ -53,9 +53,6 @@ with st.sidebar:
         **Classes:** 38 Disease Types
         """
     )
-    st.divider()
-    st.write("Developed by **Abdo Ghazala**")
-    st.caption("📧 abdoghazala20@gmail.com")
 
 st.markdown('<h1 class="main-title">🌿 AI Plant Disease Detection</h1>', unsafe_allow_html=True)
 st.markdown('<p class="sub-title">Upload a leaf image to get an instant diagnosis powered by Deep Learning.</p>', unsafe_allow_html=True)
