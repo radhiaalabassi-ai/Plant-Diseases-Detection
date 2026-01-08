@@ -5,7 +5,7 @@
 ### 🚀 Live Demo
 Click the button below to access the deployed application on Streamlit Cloud:
 
-👉 **[Launch Plant Disease Detector App](https://plant-diseases-detection.streamlit.app/)** 👈
+👉 **[Launch Plant Disease Detector App](https://plant-diseases-detection-system.streamlit.app/)** 👈
 ---
 
 ## 📖 Table of Contents
